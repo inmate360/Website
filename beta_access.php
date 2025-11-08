@@ -517,6 +517,7 @@ $stats = getInviteStats();
 
     <div class="container">
         <div class="glass-card">
+            <?php include 'nav_dropdown.php'; // Include the new dropdown menu ?>
             <div class="logo">
                 <div class="logo-icon">I</div>
                 <div class="badge">Closed Beta</div>

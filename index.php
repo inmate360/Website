@@ -1303,9 +1303,12 @@ function buildPageUrl($pageNum) {
     </style>
 </head>
 <body>
+    
     <!-- Navigation -->
     <nav class="navbar">
         <div class="navbar-container">
+                <?php include 'nav_dropdown.php'; // Include the new dropdown menu ?>
+                
             <a href="index.php" class="navbar-brand">
                 <i class="fas fa-shield-alt"></i>
                 <span>Inmate360</span>
